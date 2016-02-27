@@ -6,5 +6,19 @@ Ce gobelet pourra être représenté en 3D et être personnalisé. L'acheteur po
 
 Nous avons réalisé des maquettes : 
 
-[Maquettes]
+La page d'accueil et Greenizer sur les réseaux sociaux
+
+![](https://github.com/soDisaster/Greenizer/blob/master/wiki/maquette1.jpg)
+
+Les valeurs et affichage du gobelet en 3D pour personnalisation.
+
+![](https://github.com/soDisaster/Greenizer/blob/master/wiki/maquette2.jpg)
+
+La partie Contacts
+
+![](https://github.com/soDisaster/Greenizer/blob/master/wiki/maquette3.jpg)
+
+Un exemple de version mobile
+
+![](https://github.com/soDisaster/Greenizer/blob/master/wiki/mobile.jpg)
 
