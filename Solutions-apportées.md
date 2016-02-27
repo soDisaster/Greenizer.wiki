@@ -12,5 +12,9 @@ Nous avons adapté ce thème pour créer le site Greenizer.
 ![](https://github.com/soDisaster/Greenizer/blob/master/wiki/greenizer3.png)
 ![](https://github.com/soDisaster/Greenizer/blob/master/wiki/greenizer4.png)
 
+Le template utilise Sass. Nous avons décidé de créer un fichier qui s'ajouterait aux autres fichiers de style pour modifier les parties que nous souhaitions sans toucher au style de base. 
+
+Le site est destiné à être hébergé sur OVH. Nous avons créé des sous branches de greenizer.fr. Une pour la partie développement, une pour la partie pré-production. 
+
 
 
